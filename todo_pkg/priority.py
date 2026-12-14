@@ -410,3 +410,11 @@ def count_by_priority(tasks: Iterable["Task"]) -> dict:
         return new_acc
 
     return reduce(_accumulate, list(tasks), initial)
+
+if __name__ == "__main__":
+    print("=== Тестирование Priority ===")
+    p1 = Priority(3)
+    p2 = Priority("высокий")
+    print(f"Приоритет 1: {p1}")
+    print(f"Приоритет 2: {p2}")
+    print(f"Все уровни: {Priority.all_levels()}")
