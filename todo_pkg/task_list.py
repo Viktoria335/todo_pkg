@@ -408,3 +408,15 @@ class TaskList:
             Не вызывает.
         """
         return f"TaskList(size={len(self._tasks)})"
+
+if __name__ == "__main__":
+    print("=== Тестирование TaskList ===")
+    tl = TaskList()
+    tl.add(Task("Задача 1", "2026-12-10", priority=1))
+    tl.add(Task("Задача 2", "2026-12-11", priority=5))
+    
+    print(f"Всего задач: {tl.size}")
+    print("Сортировка:")
+    for t in tl.sorted():
+        print(t.describe())
+        
