@@ -1,60 +1,52 @@
-# To-Do List Manager (todo-pkg)
-
+# To-Do List Manager (todo_pkg)
 Консольная утилита на Python для управления задачами (to-do list), управления приоритетами и сохранения данных в JSON. 
 Проект оформлен как устанавливаемый пакет и использует CLI (интерфейс командной строки) на базе библиотеки argparse.
 
 ## Requirements:
-
 - Python (версия 3.9 и выше)
 - Встроенные библиотеки: argparse, json, re, datetime, functools
 
 ## Installation:
-
 Для установки пакета выполните команду в корневой папке проекта:
 
 ```bash
 pip install .
-```
-
-## Usage
-
+Usage
 Чтобы запустить программу и посмотреть доступные команды, используйте:
 
-```bash
-python bin/todo_cli.py --help
-```
-
+bash
+./bin/todo_pkg --help
 Основные команды программы:
 
-**Показать все задачи и отсортировать их:** 
-```bash
-python bin/todo_cli.py sort
-```
+Показать все задачи и отсортировать их:
 
-**Добавить новую задачу:** 
-```bash
-python bin/todo_cli.py add "Купить хлеб" --due 2026-12-10 --priority 3
-```
-(Пример добавления срочной задачи: `python bin/todo_cli.py add "Позвонить" --due 2026-12-07 --kind urgent`)
+bash
+./bin/todo_pkg sort
+Добавить новую задачу:
 
-**Отметить задачу выполненной (по индексу):** 
-```bash
-python bin/todo_cli.py complete 0
-```
+bash
+./bin/todo_pkg add "Купить хлеб" --due 2026-12-10 --priority 3
+(Пример добавления срочной задачи: ./bin/todo_pkg add "Позвонить" --due 2026-12-07 --kind urgent)
 
-**Удалить задачу (по индексу или описанию):** 
-```bash
-python bin/todo_cli.py remove --index 1
-```
+Отметить задачу выполненной (по индексу):
 
-**Фильтрация задач по приоритету, дате или регулярному выражению:** 
-```bash
-python bin/todo_cli.py filter --priority 5
-```
+bash
+./bin/todo_pkg complete 0
+Удалить задачу (по индексу или описанию):
 
-**Создать релиз (тег):** 
-v0.0.1
+bash
+./bin/todo_pkg remove --index 1
+Фильтрация задач по приоритету, дате или регулярному выражению:
 
-## Author
+bash
+./bin/todo_pkg filter --priority 5
+Tests
+Для запуска интеграционных тестов (проверка всех функций программы) выполните:
 
+bash
+bash tests/test_script.sh
+Release
+Текущая версия: v0.0.2
+
+Author
 Думова Виктория
