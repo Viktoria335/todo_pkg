@@ -730,3 +730,13 @@ class RecurringTask(UrgentTask):
             priority=data.get("priority", 5),
             done=data.get("done", False),
         )
+        
+if __name__ == "__main__":
+    print("=== Тестирование Task ===")
+    t1 = Task("Купить хлеб", "2026-12-10", priority=3)
+    t2 = UrgentTask("Позвонить", "2026-12-07")
+    t3 = RecurringTask("Оплатить", "2026-12-01", repeat_every=30)
+    
+    print(t1.describe())
+    print(t2.describe())
+    print(t3.describe())
