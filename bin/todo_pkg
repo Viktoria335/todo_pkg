@@ -3,7 +3,7 @@
 """Главное тело (точка входа) утилиты todo_pkg."""
 
 print("=" * 50)
-print("  To-Do List Manager (todo_pkg) v0.0.2")
+print("  To-Do List Manager (todo_pkg) v0.0.3")
 print("  Управление задачами через командную строку")
 print("=" * 50)
 print()
