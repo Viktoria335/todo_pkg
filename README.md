@@ -1,6 +1,6 @@
 # To-Do List Manager (todo_pkg)
 
-Консольная утилита на Python для управления задачами (to-do list), управления приоритетами и сохранения данных в JSON. 
+Консольная утилита на Python для управления задачами (to-do list), управления приоритетами и сохранения данных в JSON.
 Проект оформлен как устанавливаемый пакет и использует CLI (интерфейс командной строки) на базе библиотеки argparse.
 
 ## Requirements:
@@ -21,35 +21,40 @@ pip install .
 Чтобы запустить программу и посмотреть доступные команды, используйте:
 
 ```bash
-./bin/todo_pkg --help
+todo-pkg --help
 ```
 
 Основные команды программы:
 
 **Показать все задачи и отсортировать их:**
 ```bash
-./bin/todo_pkg sort
+todo-pkg sort
 ```
 
 **Добавить новую задачу:**
 ```bash
-./bin/todo_pkg add "Купить хлеб" --due 2026-12-10 --priority 3
+todo-pkg add "Купить хлеб" --due 2026-12-10 --priority 3
 ```
-(Пример добавления срочной задачи: `./bin/todo_pkg add "Позвонить" --due 2026-12-07 --kind urgent`)
+(Пример добавления срочной задачи: `todo-pkg add "Позвонить" --due 2026-12-07 --kind urgent`)
 
 **Отметить задачу выполненной (по индексу):**
 ```bash
-./bin/todo_pkg complete 0
+todo-pkg complete 0
 ```
 
 **Удалить задачу (по индексу или описанию):**
 ```bash
-./bin/todo_pkg remove --index 1
+todo-pkg remove --index 1
 ```
 
 **Фильтрация задач по приоритету, дате или регулярному выражению:**
 ```bash
-./bin/todo_pkg filter --priority 5
+todo-pkg filter --priority 5
+```
+
+**Статистика по приоритетам:**
+```bash
+todo-pkg sort --stats
 ```
 
 ## Tests
@@ -62,7 +67,7 @@ bash tests/test_script.sh
 
 ## Release
 
-Текущая версия: **v0.0.2**
+Текущая версия: **v0.0.3**
 
 ## Author
 
