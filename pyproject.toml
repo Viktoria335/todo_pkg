@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "todo-pkg"
-version = "v0.0.2"
+version = "0.0.3"
 description = "Управление задачами (to-do list): CLI-утилита с JSON-хранилищем, приоритетами и иерархией задач."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "Apache-2.0" }
 authors = [
-    { name = "Student Developer", email = "student@example.com" },
+    { name = "Думова Виктория", email = "student@example.com" },
 ]
 keywords = ["todo", "task", "cli", "coursework", "argparse", "json"]
 classifiers = [
@@ -35,10 +35,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/<username>/todo-coursework"
-Repository = "https://github.com/<username>/todo-coursework"
-Issues = "https://github.com/<username>/todo-coursework/issues"
-Documentation = "https://github.com/<username>/todo-coursework/blob/main/DOCS.md"
+Homepage = "https://github.com/Viktoria335/todo_pkg"
+Repository = "https://github.com/Viktoria335/todo_pkg"
+Issues = "https://github.com/Viktoria335/todo_pkg/issues"
 
 [project.scripts]
 todo-pkg = "todo_pkg.cli:main"
