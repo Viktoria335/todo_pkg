@@ -4,7 +4,7 @@ from .task import Task, UrgentTask, RegularTask, RecurringTask
 from .task_list import TaskList
 from .priority import Priority
 
-__version__ = "v0.0.2"
+__version__ = "v0.0.3"
 __all__ = [
     "Task", "UrgentTask", "RegularTask", "RecurringTask",
     "TaskList", "Priority", "__version__",
