@@ -410,7 +410,7 @@ def main(argv=None) -> int:
     """
     Что делает?
         Точка входа CLI: парсит аргументы и вызывает обработчик команды.
-        Возвращает код; обёртка __main__ превращает его в SystemExit(code).
+        Если аргументов нет — выводит красивое приветствие.
 
     Args:
         argv (list[str] | None): аргументы; None — брать из argparse (os-level).
@@ -422,6 +422,26 @@ def main(argv=None) -> int:
         Не вызывает (ожидаемые ошибки перехвачены декоратором).
     """
     parser = build_parser()
+    
+    if argv is None:
+        import os
+        argv = os.sys.argv[1:] if hasattr(os, "sys") else []
+    if not argv:
+        print("=" * 50)
+        print("  To-Do List Manager (todo_pkg) v0.0.3")
+        print("  Управление задачами через командную строку")
+        print("=" * 50)
+        print()
+        print("Использование: todo-pkg <команда> [аргументы]")
+        print("Команды: add, complete, remove, filter, sort")
+        print("Справка: todo-pkg --help")
+        print()
+        print("Примеры:")
+        print('  todo-pkg add "Купить хлеб" --due 2026-12-10 --priority 3')
+        print("  todo-pkg sort --stats")
+        print("  todo-pkg filter --priority 5")
+        print("=" * 50)
+        return 0
     args = parser.parse_args(argv)
     return args.func(args)
 
