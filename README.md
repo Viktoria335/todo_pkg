@@ -67,7 +67,7 @@ bash tests/test_script.sh
 
 ## Release
 
-Текущая версия: **v0.0.3**
+Текущая версия: **v0.0.4**
 
 ## Author
 
